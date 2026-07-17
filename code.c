@@ -3,6 +3,6 @@
 
 int mian(void)
 {
-	printf("upload code.c\n");
+	printf("111\n");
 	return 0;
 }
